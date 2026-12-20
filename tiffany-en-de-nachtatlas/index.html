@@ -216,6 +216,15 @@ const engine = new Engine(GODOT_CONFIG);
 	}
 }());
 		</script>
-	</body>
+	<div id="appLink" style="position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:9999;background:#102338;border:1px solid #efc580;border-radius:22px;white-space:nowrap;font:bold 15px system-ui">
+<a href="android.html" style="display:inline-block;color:#ffdea4;padding:11px 15px">Download voor Android</a><button type="button" aria-label="Sluiten" style="color:white;background:none;border:0;font-size:20px;padding:8px 14px;cursor:pointer">×</button></div>
+<script>
+(()=>{const box=document.getElementById('appLink'), close=()=>box.remove();
+box.querySelector('button').onclick=close;
+document.getElementById('canvas').addEventListener('pointerdown',close,{once:true});
+window.addEventListener('keydown',e=>{if(!box.contains(e.target)&&e.key!=='Tab')close()});
+setTimeout(()=>{if(!box.matches(':focus-within,:hover'))close()},25000)})();
+</script>
+</body>
 </html>
 
