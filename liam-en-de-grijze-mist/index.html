@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liam en de Grijze Mist · een magisch leeravontuur voor groep 3</title>
+<meta name="description" content="Oefen rekenen, lezen, verhalen en spelling in een 3D-dorp met je Klavervosje. Speel in de browser of installeer de app op Android.">
+<meta name="theme-color" content="#092e3d">
+<link rel="icon" href="icoon.jpg">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#092e3d;color:#f8efd9;font:18px/1.6 system-ui,"Segoe UI",sans-serif}
+  header{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;background:url(titel.jpg) 70% center/cover}
+  header::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#092e3d 2%,rgba(9,46,61,.62) 45%,rgba(9,46,61,0) 80%)}
+  header>div{position:relative;z-index:1;width:min(62rem,100%);margin:auto;padding:0 1.25rem 2rem}
+  h1{margin:0;font-size:clamp(2.6rem,9vw,4.6rem);line-height:1.05;color:#fff0c8;text-shadow:0 3px 14px #04161e}
+  h2{color:#ffda91;margin:0 0 .6rem;font-size:1.5rem}
+  header p{margin:.4rem 0 1.2rem;font-size:1.2rem;text-shadow:0 2px 8px #04161e}
+  .knoppen{display:flex;flex-wrap:wrap;gap:.8rem}
+  .knop{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:.7rem 1.6rem;border-radius:2rem;font-weight:700;font-size:1.15rem;text-decoration:none;border:3px solid #ffda91}
+  .hoofd{background:#ffda91;color:#102338}
+  .tweede{background:rgba(9,46,61,.75);color:#ffeab5}
+  .knop:hover{filter:brightness(1.08)} .knop:focus-visible{outline:4px solid #fff}
+  small{display:block;margin-top:.7rem;color:#c9dde6}
+  main{width:min(62rem,100%);margin:auto;padding:1rem 1.25rem 3rem}
+  section{margin-top:2.6rem}
+  img.shot{display:block;width:100%;height:auto;border-radius:18px;border:3px solid #24556a}
+  .rij{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+  figure{margin:0} figcaption{margin-top:.4rem;color:#c9dde6;font-size:.95rem}
+  .kader{background:#123d4f;border-radius:18px;padding:1.3rem 1.5rem}
+  li{margin:.35rem 0}
+  a{color:#ffda91}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Liam en de Grijze Mist</h1>
+    <p>Een magisch leeravontuur voor groep 3: rekenen, lezen, verhalen en spelling.</p>
+    <div class="knoppen">
+      <a class="knop hoofd" id="download" href="Liam-en-de-Grijze-Mist-1.1.2.apk" download>⬇ Download voor Android</a>
+      <a class="knop tweede" id="speel" href="spelen.html">▶ Speel in je browser</a>
+    </div>
+    <small>Versie 1.1.2 · APK van 74 MB · Android 7 of hoger · gratis, zonder reclame</small>
+  </div>
+</header>
+<main>
+  <section class="rij">
+    <figure><img class="shot" src="dorp.jpg" alt="Het dorp op een telefoon, met de ronde loopknop en de springknop"><figcaption>Loop door Klaverdorp en zoek elke dag de gouden klavers.</figcaption></figure>
+    <figure><img class="shot" src="les.jpg" alt="Een rekenvraag bij Meester Plus met drie antwoorden"><figcaption>Verdien 34 sterren bij vier leraren.</figcaption></figure>
+  </section>
+
+  <section class="kader">
+    <h2>Zo installeer je de app</h2>
+    <ol>
+      <li>Open deze pagina op je Android-telefoon of -tablet en tik op <b>Download voor Android</b>.</li>
+      <li>Open het bestand <b>Liam-en-de-Grijze-Mist-1.1.2.apk</b> bij je downloads.</li>
+      <li>Vraagt Android of je browser apps mag installeren? Sta dat alleen voor deze keer toe, tik op <b>Installeren</b> en zet de toestemming daarna weer uit.</li>
+    </ol>
+    <p>De app komt niet uit de Play Store, daarom vraagt Android dit. Na het installeren werkt het spel zonder internet.</p>
+    <!--geenoud--><p>Zegt een heel oude tablet dat de app niet compatibel is? <a href="spelen.html">Speel dan in de browser</a>.</p><!--/geenoud-->
+    <p>Op een iPhone of iPad kun je niet installeren; daar speel je in de browser.</p>
+  </section>
+
+  <section class="rij">
+    <div>
+      <h2>Zo speel je</h2>
+      <ul>
+        <li><b>Telefoon of tablet:</b> schuif links met je duim om te lopen (helemaal naar de rand is rennen) en tik op <b>Spring</b>. Houd het toestel liggend.</li>
+        <li><b>Computer:</b> loop met WASD of de pijltjes, ren met Shift, spring met de spatiebalk en praat met E.</li>
+        <li>Tik op de knop boven een leraar om een les te kiezen.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Voor ouders</h2>
+      <ul>
+        <li>Je voortgang blijft op het apparaat zelf. Er is geen account.</li>
+        <li>De app en de browserversie bewaren elk hun eigen voortgang.</li>
+        <li><a href="Leerbundel-groep-3.pdf">Leerbundel groep 3 (pdf)</a> om op papier te oefenen.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section><img class="shot" src="fontein.jpg" alt="De fontein en de brug naar het kasteel"></section>
+</main>
+<script>
+  // Op iPhone en iPad kan geen APK: dan staat spelen in de browser vooraan.
+  if (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+    const speel = document.getElementById("speel"), download = document.getElementById("download");
+    speel.classList.replace("tweede", "hoofd");
+    download.classList.replace("hoofd", "tweede");
+    download.before(speel);
+  }
+</script>
+</body>
+</html>
